@@ -1,0 +1,1 @@
+Collection of small technical notes to prevent future issues
